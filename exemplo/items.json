@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Care worker",
+      "human_skill_share": 92,
+      "automation_exposure": 18,
+      "retraining_access": 55
+    },
+    {
+      "name": "Truck driver",
+      "human_skill_share": 48,
+      "automation_exposure": 74,
+      "retraining_access": 40
+    },
+    {
+      "name": "Teacher",
+      "human_skill_share": 88,
+      "automation_exposure": 25,
+      "retraining_access": 70
+    },
+    {
+      "name": "Data entry clerk",
+      "human_skill_share": 22,
+      "automation_exposure": 91,
+      "retraining_access": 35
+    },
+    {
+      "name": "Electrician",
+      "human_skill_share": 76,
+      "automation_exposure": 32,
+      "retraining_access": 65
+    },
+    {
+      "name": "Graphic designer",
+      "human_skill_share": 81,
+      "automation_exposure": 58,
+      "retraining_access": 60
+    }
+  ]
+}
