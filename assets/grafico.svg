@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354">
+<rect width="900" height="100%" fill="#070b14"/>
+<text x="36" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f1f5f9">ARA 2056 — Future of Work Scenarios</text>
+<text x="36" y="70" font-family="sans-serif" font-size="15" fill="#94a3b8">Transition resilience (0-100) · demo 2026-12-18</text>
+<text x="36" y="116" font-family="sans-serif" font-size="16" fill="#e2e8f0">Care worker</text>
+<rect x="300" y="96" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="96" width="373.1" height="24" rx="12" fill="#f87171"/>
+<text x="776" y="116" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f87171">81.1</text>
+<text x="36" y="160" font-family="sans-serif" font-size="16" fill="#e2e8f0">Teacher</text>
+<rect x="300" y="140" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="140" width="367.5" height="24" rx="12" fill="#f87171"/>
+<text x="776" y="160" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f87171">79.9</text>
+<text x="36" y="204" font-family="sans-serif" font-size="16" fill="#e2e8f0">Electrician</text>
+<rect x="300" y="184" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="184" width="326.6" height="24" rx="12" fill="#f87171"/>
+<text x="776" y="204" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f87171">71.0</text>
+<text x="36" y="248" font-family="sans-serif" font-size="16" fill="#e2e8f0">Graphic designer</text>
+<rect x="300" y="228" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="228" width="290.7" height="24" rx="12" fill="#f87171"/>
+<text x="776" y="248" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f87171">63.2</text>
+<text x="36" y="292" font-family="sans-serif" font-size="16" fill="#e2e8f0">Truck driver</text>
+<rect x="300" y="272" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="272" width="178.0" height="24" rx="12" fill="#f87171"/>
+<text x="776" y="292" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f87171">38.7</text>
+<text x="36" y="336" font-family="sans-serif" font-size="16" fill="#e2e8f0">Data entry clerk</text>
+<rect x="300" y="316" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="316" width="92.5" height="24" rx="12" fill="#f87171"/>
+<text x="776" y="336" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f87171">20.1</text>
+</svg>
